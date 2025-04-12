@@ -1,5 +1,7 @@
 # Instalación (visualización del sitio)
 
+<https://actividad4irm2710854.my.canva.site/>
+
 > **Importante:** este proyecto **no requiere instalación de software ni credenciales de edición**.  
 > El “despliegue” ya está publicado en Canva Sites; basta con **visitar la URL** para acceder al contenido.
 
